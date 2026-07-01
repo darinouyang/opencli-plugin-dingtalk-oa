@@ -1,0 +1,6 @@
+{
+  "name": "opencli-plugin-dingtalk-oa",
+  "version": "0.1.0",
+  "opencli": ">=1.8.0",
+  "description": "钉钉 OA 后台 (oa.dingtalk.com) 应用管理 CLI：应用清单查询 + 单应用启用/停用/可见范围/卸载。"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "opencli-plugin-dingtalk-oa",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "钉钉 OA 后台应用管理 CLI plugin",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "fixtures",
+    "opencli-plugin.json",
+    "README.md"
+  ],
+  "keywords": ["opencli", "opencli-plugin", "dingtalk", "oa"],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@jackwener/opencli": ">=1.8.0"
+  }
+}
